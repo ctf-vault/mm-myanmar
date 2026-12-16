@@ -1,4 +1,231 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "CYBERGON 2023",
+          "path": "competitions/cybergon/2023",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "cybergon-2023-main-crypto-001",
+                  "name": "All_in_One",
+                  "path": "competitions/cybergon/2023/rounds/main/crypto/001-all-in-one",
+                  "slug": "001-all-in-one"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cybergon-2023-main-crypto-002",
+                  "name": "Dots",
+                  "path": "competitions/cybergon/2023/rounds/main/crypto/002-dots",
+                  "slug": "002-dots"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cybergon-2023-main-crypto-003",
+                  "name": "EZ_RSA",
+                  "path": "competitions/cybergon/2023/rounds/main/crypto/003-ez-rsa",
+                  "slug": "003-ez-rsa"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cybergon-2023-main-crypto-004",
+                  "name": "Game",
+                  "path": "competitions/cybergon/2023/rounds/main/crypto/004-game",
+                  "slug": "004-game"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cybergon-2023-main-crypto-005",
+                  "name": "Now_You_See_Me_1",
+                  "path": "competitions/cybergon/2023/rounds/main/crypto/005-now-you-see-me-1",
+                  "slug": "005-now-you-see-me-1"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cybergon-2023-main-crypto-006",
+                  "name": "Now_You_See_Me_2",
+                  "path": "competitions/cybergon/2023/rounds/main/crypto/006-now-you-see-me-2",
+                  "slug": "006-now-you-see-me-2"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cybergon-2023-main-crypto-007",
+                  "name": "Warm_Up_1",
+                  "path": "competitions/cybergon/2023/rounds/main/crypto/007-warm-up-1",
+                  "slug": "007-warm-up-1"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cybergon-2023-main-crypto-008",
+                  "name": "Warm_Up_2",
+                  "path": "competitions/cybergon/2023/rounds/main/crypto/008-warm-up-2",
+                  "slug": "008-warm-up-2"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cybergon-2023-main-crypto-009",
+                  "name": "dO_nOT_aCCESS",
+                  "path": "competitions/cybergon/2023/rounds/main/crypto/009-do-not-access",
+                  "slug": "009-do-not-access"
+                },
+                {
+                  "category": "forensics",
+                  "id": "cybergon-2023-main-forensics-001",
+                  "name": "Frozen_Xip",
+                  "path": "competitions/cybergon/2023/rounds/main/forensics/001-frozen-xip",
+                  "slug": "001-frozen-xip"
+                },
+                {
+                  "category": "forensics",
+                  "id": "cybergon-2023-main-forensics-002",
+                  "name": "Hide_and_Seek",
+                  "path": "competitions/cybergon/2023/rounds/main/forensics/002-hide-and-seek",
+                  "slug": "002-hide-and-seek"
+                },
+                {
+                  "category": "forensics",
+                  "id": "cybergon-2023-main-forensics-003",
+                  "name": "Malfunctioning_File",
+                  "path": "competitions/cybergon/2023/rounds/main/forensics/003-malfunctioning-file",
+                  "slug": "003-malfunctioning-file"
+                },
+                {
+                  "category": "misc",
+                  "id": "cybergon-2023-main-misc-001",
+                  "name": "Captured",
+                  "path": "competitions/cybergon/2023/rounds/main/misc/001-captured",
+                  "slug": "001-captured"
+                },
+                {
+                  "category": "misc",
+                  "id": "cybergon-2023-main-misc-002",
+                  "name": "Find_Me",
+                  "path": "competitions/cybergon/2023/rounds/main/misc/002-find-me",
+                  "slug": "002-find-me"
+                },
+                {
+                  "category": "pwn",
+                  "id": "cybergon-2023-main-pwn-001",
+                  "name": "Tour",
+                  "path": "competitions/cybergon/2023/rounds/main/pwn/001-tour",
+                  "slug": "001-tour"
+                },
+                {
+                  "category": "pwn",
+                  "id": "cybergon-2023-main-pwn-002",
+                  "name": "autograph",
+                  "path": "competitions/cybergon/2023/rounds/main/pwn/002-autograph",
+                  "slug": "002-autograph"
+                },
+                {
+                  "category": "pwn",
+                  "id": "cybergon-2023-main-pwn-003",
+                  "name": "notebook",
+                  "path": "competitions/cybergon/2023/rounds/main/pwn/003-notebook",
+                  "slug": "003-notebook"
+                },
+                {
+                  "category": "pwn",
+                  "id": "cybergon-2023-main-pwn-004",
+                  "name": "really_random",
+                  "path": "competitions/cybergon/2023/rounds/main/pwn/004-really-random",
+                  "slug": "004-really-random"
+                },
+                {
+                  "category": "pwn",
+                  "id": "cybergon-2023-main-pwn-005",
+                  "name": "teeny",
+                  "path": "competitions/cybergon/2023/rounds/main/pwn/005-teeny",
+                  "slug": "005-teeny"
+                },
+                {
+                  "category": "rev",
+                  "id": "cybergon-2023-main-rev-001",
+                  "name": "Hollywood",
+                  "path": "competitions/cybergon/2023/rounds/main/rev/001-hollywood",
+                  "slug": "001-hollywood"
+                },
+                {
+                  "category": "rev",
+                  "id": "cybergon-2023-main-rev-002",
+                  "name": "Mad_Genius",
+                  "path": "competitions/cybergon/2023/rounds/main/rev/002-mad-genius",
+                  "slug": "002-mad-genius"
+                },
+                {
+                  "category": "rev",
+                  "id": "cybergon-2023-main-rev-003",
+                  "name": "Old_Obfuscation",
+                  "path": "competitions/cybergon/2023/rounds/main/rev/003-old-obfuscation",
+                  "slug": "003-old-obfuscation"
+                },
+                {
+                  "category": "rev",
+                  "id": "cybergon-2023-main-rev-004",
+                  "name": "Super_Secure_Encryption",
+                  "path": "competitions/cybergon/2023/rounds/main/rev/004-super-secure-encryption",
+                  "slug": "004-super-secure-encryption"
+                },
+                {
+                  "category": "rev",
+                  "id": "cybergon-2023-main-rev-005",
+                  "name": "What_is_it",
+                  "path": "competitions/cybergon/2023/rounds/main/rev/005-what-is-it",
+                  "slug": "005-what-is-it"
+                },
+                {
+                  "category": "stego",
+                  "id": "cybergon-2023-main-stego-001",
+                  "name": "Catch_Me_If_You_Can",
+                  "path": "competitions/cybergon/2023/rounds/main/stego/001-catch-me-if-you-can",
+                  "slug": "001-catch-me-if-you-can"
+                },
+                {
+                  "category": "stego",
+                  "id": "cybergon-2023-main-stego-002",
+                  "name": "Data_Exfiltration",
+                  "path": "competitions/cybergon/2023/rounds/main/stego/002-data-exfiltration",
+                  "slug": "002-data-exfiltration"
+                },
+                {
+                  "category": "stego",
+                  "id": "cybergon-2023-main-stego-003",
+                  "name": "Warm_Up_1",
+                  "path": "competitions/cybergon/2023/rounds/main/stego/003-warm-up-1",
+                  "slug": "003-warm-up-1"
+                },
+                {
+                  "category": "stego",
+                  "id": "cybergon-2023-main-stego-004",
+                  "name": "Your_Favorite_MTV",
+                  "path": "competitions/cybergon/2023/rounds/main/stego/004-your-favorite-mtv",
+                  "slug": "004-your-favorite-mtv"
+                },
+                {
+                  "category": "web",
+                  "id": "cybergon-2023-main-web-001",
+                  "name": "Love_is_Blurry",
+                  "path": "competitions/cybergon/2023/rounds/main/web/001-love-is-blurry",
+                  "slug": "001-love-is-blurry"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/cybergon/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        }
+      ],
+      "id": "cybergon",
+      "name": "CYBERGON",
+      "path": "competitions/cybergon"
+    }
+  ],
   "schema_version": "1.0"
 }

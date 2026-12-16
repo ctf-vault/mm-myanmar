@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: cybergon
+name: CYBERGON
+country: MM
+organizer:
+  name: My4nM4r
+  website: null
+website: https://cybergon.ctfd.io/
+description: CYBERGON is a capture-the-flag competition organised by My4nM4r. The archive contains 1 edition(s), from 2023 to 2023.
+metadata:
+  established_year: 2023
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/974/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2058
+  url: https://ctftime.org/event/2058/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CYBERGON
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
